@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drill 2 | Live Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">&larr; All drills</a>
+    <h1>Drill 2: Live search</h1>
+    <p class="lead">Type in the box. The list filters while you type, without reloading the page.</p>
+
+    <section class="card" aria-label="Product search">
+      <label for="search">Search products</label>
+      <input type="search" id="search" placeholder="Try: lawn, dupatta, cotton" autocomplete="off">
+
+      <p class="result-count" id="result-count" role="status"></p>
+      <ul class="product-list" id="product-list"></ul>
+      <p class="empty" id="empty-message" hidden>No products found</p>
+    </section>
+  </main>
+
+  <script src="search.js"></script>
+</body>
+</html>

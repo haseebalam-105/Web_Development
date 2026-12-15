@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drill 1 | Quantity Stepper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">&larr; All drills</a>
+    <h1>Drill 1: Quantity stepper</h1>
+    <p class="lead">Press + or - to change the number. It never goes below 1.</p>
+
+    <div class="card">
+      <div class="product-row">
+        <div>
+          <p class="product-name" id="item-name">3 Piece - Printed Lawn Suit</p>
+          <p class="price">Rs. <span id="unit-price">5,990</span> each</p>
+        </div>
+
+        <div class="stepper" role="group" aria-label="Quantity">
+          <button type="button" id="minus" aria-label="Decrease quantity">&minus;</button>
+          <output id="quantity" aria-live="polite">1</output>
+          <button type="button" id="plus" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+
+      <p class="total">Total: Rs. <span id="total">5,990</span></p>
+      <p class="hint" id="limit-hint">Minimum 1, maximum 99.</p>
+    </div>
+  </main>
+
+  <script src="stepper.js"></script>
+</body>
+</html>
