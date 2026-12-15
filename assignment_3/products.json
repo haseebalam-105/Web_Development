@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "3 Piece - Printed Lawn Suit",
+    "price": 5990,
+    "image": "images/p1.webp",
+    "description": "Unstitched 3 piece suit with a printed lawn shirt, a dyed cotton trouser and a printed chiffon dupatta. Soft, light fabric that is comfortable for everyday summer wear."
+  },
+  {
+    "id": 2,
+    "name": "2 Piece - Embroidered Cambric Suit",
+    "price": 7490,
+    "image": "images/p2.webp",
+    "description": "Unstitched 2 piece suit with an embroidered cambric shirt and a matching dyed trouser. A smooth, easy-care fabric that works well for cooler days and evening wear."
+  },
+  {
+    "id": 3,
+    "name": "3 Piece - Embroidered Lawn Suit",
+    "price": 8990,
+    "image": "images/p3.webp",
+    "description": "Unstitched 3 piece suit with a richly embroidered lawn shirt, a dyed trouser and a printed dupatta. Detailed thread work on the front and sleeves makes it a good choice for festive days."
+  },
+  {
+    "id": 4,
+    "name": "2 Piece - Printed Khaddar Suit",
+    "price": 6490,
+    "image": "images/p4.webp",
+    "description": "Unstitched 2 piece suit with a printed khaddar shirt and a dyed khaddar trouser. Warm and textured, it keeps its colour well and is comfortable through the winter months."
+  },
+  {
+    "id": 5,
+    "name": "Unstitched 3 Piece - Digital Print Suit",
+    "price": 4990,
+    "image": "images/p5.webp",
+    "description": "Unstitched 3 piece suit with a digitally printed shirt, a plain trouser and a printed dupatta. Light fabric with a sharp, detailed print that stays bright after washing."
+  },
+  {
+    "id": 6,
+    "name": "Embroidered Cotton Kurta",
+    "price": 3990,
+    "image": "images/p6.webp",
+    "description": "Ready-to-wear cotton kurta with fine embroidery around the neckline and cuffs. A relaxed straight cut that goes with trousers, tights or a shalwar."
+  },
+  {
+    "id": 7,
+    "name": "Printed Lawn Shirt",
+    "price": 2990,
+    "image": "images/p7.webp",
+    "description": "Ready-to-wear lawn shirt with an all-over print. Light and breathable, and easy to pair with plain trousers for work or casual outings."
+  },
+  {
+    "id": 8,
+    "name": "Embroidered Chiffon Dupatta",
+    "price": 3490,
+    "image": "images/p8.webp",
+    "description": "Soft chiffon dupatta with embroidered borders on all four sides. It drapes easily and adds a finished look to a plain suit."
+  },
+  {
+    "id": 9,
+    "name": "2 Piece - Dyed Cotton Suit",
+    "price": 5490,
+    "image": "images/p9.webp",
+    "description": "Ready-to-wear 2 piece suit in dyed cotton, with a straight shirt and a matching trouser. A plain, comfortable set for everyday use."
+  },
+  {
+    "id": 10,
+    "name": "Printed Cambric Shirt",
+    "price": 2490,
+    "image": "images/p10.webp",
+    "description": "Ready-to-wear cambric shirt with a small repeat print. A soft, smooth fabric with a regular fit that is easy to wear all day."
+  },
+  {
+    "id": 11,
+    "name": "Embroidered Net Dupatta",
+    "price": 4290,
+    "image": "images/p11.webp",
+    "description": "Light net dupatta with embroidery and a scalloped edge. Adds a delicate finish to plain and printed suits for parties and special occasions."
+  },
+  {
+    "id": 12,
+    "name": "Cotton Trousers",
+    "price": 1990,
+    "image": "images/p12.webp",
+    "description": "Straight-cut cotton trousers with an elastic back waist. A basic piece that works with most shirts and kurtas."
+  }
+]
