@@ -1,0 +1,15 @@
+<div class="auth-card mx-auto">
+  <h1 class="h3 mb-4">Login</h1>
+  <form action="/login" method="POST">
+    <div class="mb-3">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" class="form-control" id="email" name="email" required autocomplete="email" />
+    </div>
+    <div class="mb-3">
+      <label for="password" class="form-label">Password</label>
+      <input type="password" class="form-control" id="password" name="password" required autocomplete="current-password" />
+    </div>
+    <button class="btn btn-dark w-100" type="submit">Login</button>
+  </form>
+  <p class="small mt-3 mb-0">New here? <a href="/register">Create an account</a></p>
+</div>

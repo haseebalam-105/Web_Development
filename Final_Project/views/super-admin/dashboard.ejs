@@ -1,0 +1,16 @@
+<h1 class="h3 mb-4">Super Admin Dashboard</h1>
+<div class="row g-3">
+  <div class="col-12 col-md-4">
+    <div class="card text-center"><div class="card-body"><div class="display-6" id="stat-products"><%= stats.products %></div><div>Products</div></div></div>
+  </div>
+  <div class="col-12 col-md-4">
+    <div class="card text-center"><div class="card-body"><div class="display-6" id="stat-categories"><%= stats.categories %></div><div>Categories</div></div></div>
+  </div>
+  <div class="col-12 col-md-4">
+    <div class="card text-center"><div class="card-body"><div class="display-6" id="stat-users"><%= stats.users %></div><div>Users</div></div></div>
+  </div>
+</div>
+<div class="mt-4">
+  <a href="/super-admin/products" class="btn btn-dark">Manage products</a>
+  <a href="/admin" class="btn btn-outline-dark">Open the admin app (uses the REST API)</a>
+</div>

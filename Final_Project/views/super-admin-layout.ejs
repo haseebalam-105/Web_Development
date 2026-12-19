@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/stylesheets/bootstrap.min.css" />
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand site-logo-admin" href="/super-admin">SAPPHIRE ADMIN</a>
+      <ul class="navbar-nav ms-auto flex-row gap-3">
+        <li class="nav-item"><a class="nav-link" href="/">Visit Main Site</a></li>
+        <li class="nav-item"><a class="nav-link" href="/super-admin/products">Products CRUD</a></li>
+        <li class="nav-item"><a class="nav-link" href="/super-admin">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="/admin">Admin App</a></li>
+        <li class="nav-item"><a class="nav-link" href="/logout">Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <% if (typeof flash !== "undefined") { %>
+    <div class="alert alert-<%= flash.type %>" role="alert"><%= flash.message %></div>
+    <% } %>
+    <%- body %>
+  </div>
+</body>
+</html>

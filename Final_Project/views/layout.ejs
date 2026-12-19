@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= typeof pagetitle !== "undefined" ? pagetitle + " | " : "" %>Sapphire</title>
+    <link rel="stylesheet" href="/stylesheets/bootstrap.min.css" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <script src="/javascripts/bootstrap.bundle.min.js" defer></script>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <%- include("layouts/partials/header") %>
+
+    <% if (typeof flash !== "undefined") { %>
+    <div class="container mt-3">
+      <div class="alert alert-<%= flash.type %> mb-0" role="alert"><%= flash.message %></div>
+    </div>
+    <% } %>
+
+    <main class="container body py-4"><%- body %></main>
+
+    <footer class="site-footer mt-auto pt-4 pb-3">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <h2 class="h6 text-uppercase">Sapphire</h2>
+            <p class="small mb-0">Pakistani fashion for women. A student MERN project.</p>
+          </div>
+          <div class="col-6 col-md-4">
+            <h2 class="h6 text-uppercase">Shop</h2>
+            <ul class="list-unstyled small mb-0">
+              <li><a href="/">All Products</a></li>
+              <li><a href="/cart">Shopping Cart</a></li>
+              <li><a href="/my-account">My Account</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-4">
+            <h2 class="h6 text-uppercase">Help</h2>
+            <ul class="list-unstyled small mb-0">
+              <li><a href="/contact-us">Contact Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <%- defineContent("footer") %>
+        <hr class="my-3" />
+        <p class="small text-center mb-0">&copy; 2026 Sapphire. Student project.</p>
+      </div>
+    </footer>
+  </body>
+</html>

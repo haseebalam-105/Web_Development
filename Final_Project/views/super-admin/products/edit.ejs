@@ -1,0 +1,50 @@
+<h1 class="h3 mb-3">Edit Product</h1>
+
+<form action="/super-admin/products/edit/<%= product._id %>" method="POST" enctype="multipart/form-data" style="max-width: 640px">
+  <div class="mb-3">
+    <label for="name" class="form-label">Product Name</label>
+    <input type="text" id="name" name="name" class="form-control" value="<%= product.name || "" %>" required />
+  </div>
+
+  <div class="mb-3">
+    <label for="price" class="form-label">Price (Rs.)</label>
+    <input type="number" id="price" name="price" class="form-control" min="0" step="1" value="<%= product.price !== undefined ? product.price : "" %>" required />
+  </div>
+
+  <div class="mb-3">
+    <label for="color" class="form-label">Color</label>
+    <input type="text" id="color" name="color" class="form-control" value="<%= product.color || "" %>" />
+  </div>
+
+  <div class="mb-3">
+    <label for="department" class="form-label">Category (department)</label>
+    <select id="department" name="department" class="form-select">
+      <option value="">- none -</option>
+      <% categories.forEach(function (category) { %>
+      <option value="<%= category.name %>" <%= product.department === category.name ? "selected" : "" %>><%= category.name %></option>
+      <% }) %>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="description" class="form-label">Description</label>
+    <textarea id="description" name="description" class="form-control" rows="3"><%= product.description || "" %></textarea>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Current Image</label><br />
+    <% if (product.image) { %>
+    <img src="/images/uploaded/<%= product.image %>" alt="Product Image" width="100" class="mb-2" />
+    <% } else { %>
+    <p>No image uploaded.</p>
+    <% } %>
+  </div>
+
+  <div class="mb-3">
+    <label for="image" class="form-label">Change Image</label>
+    <input type="file" id="image" name="image" class="form-control" accept="image/*" />
+  </div>
+
+  <button type="submit" class="btn btn-primary">Update Product</button>
+    <a href="/super-admin/products" class="btn btn-secondary">Cancel</a>
+</form>

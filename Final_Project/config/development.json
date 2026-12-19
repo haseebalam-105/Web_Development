@@ -1,0 +1,7 @@
+{
+  "jwtPrivateKey": "myPrivateKey-change-me-in-production",
+  "db": "mongodb://127.0.0.1:27017/sapphire_store",
+  "port": "4000",
+  "sessionSecret": "MySessionSecret-change-me-in-production",
+  "cron": "false"
+}
