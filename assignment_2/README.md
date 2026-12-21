@@ -12,9 +12,7 @@ A static, responsive front page and product page for an online clothing store, m
 
 **Reference screenshot:**
 
-![Reference site screenshot - Sapphire](reference-screenshot.png)
 
-> Add your own screenshot of the Sapphire site, saved as `reference-screenshot.png` in this folder, so the image above displays.
 
 ## Pages
 
