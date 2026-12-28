@@ -104,7 +104,7 @@ form.addEventListener("submit", (event) => {
   event.preventDefault();                       // we decide if the form may go through
   formAlert.hidden = true;
 
-  // validate every field (map, not forEach, so no field is skipped), then look for failures
+  // validate every field , then look for failures
   const results = fields.map((field) => ({ field, ok: validateField(field) }));
   const firstBad = results.find((r) => !r.ok);
 

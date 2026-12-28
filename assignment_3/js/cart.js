@@ -53,6 +53,7 @@ const Cart = (() => {
     }
   }
 
+//what happens after cart changed
   function changed() {
     save();
     updateBadge();

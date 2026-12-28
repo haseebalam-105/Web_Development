@@ -90,10 +90,12 @@ root.addEventListener("click", (event) => {
   }
 });
 
+//Manual update of teh quantity nmber of products
+
 root.addEventListener("change", (event) => {
   if (event.target.matches(".qty-input")) {
     const id = Number(event.target.closest(".cart-item").dataset.id);
-    Cart.setQuantity(id, event.target.value);   // setQuantity fixes empty / 0 / negative / too big values
+    Cart.setQuantity(id, event.target.value);   
   }
 });
 
