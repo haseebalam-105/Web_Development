@@ -24,7 +24,7 @@ router.get("/products/create", async (req, res) => {
   const categories = await Category.find().sort({ _id: 1 });
   res.render("super-admin/products/create", { categories, product: {} });
 });
-
+ 
 // POST - handle form submission
 router.post("/products/create", uploadImage, async (req, res) => {
   if (req.uploadError) {
@@ -46,7 +46,7 @@ router.post("/products/create", uploadImage, async (req, res) => {
   }
 });
 
-// GET - render edit form
+// GET - render edit form with old values already filled in
 router.get("/products/edit/:id", async (req, res, next) => {
   if (!OBJECT_ID.test(req.params.id)) return next();
   const product = await Product.findById(req.params.id);
@@ -78,7 +78,7 @@ router.post("/products/edit/:id", uploadImage, async (req, res, next) => {
   }
 });
 
-// POST - delete (a form button, not a link, so that a link on another website can not delete products)
+// POST - delete 
 router.post("/products/delete/:id", async (req, res, next) => {
   if (!OBJECT_ID.test(req.params.id)) return next();
   await Product.findByIdAndDelete(req.params.id);

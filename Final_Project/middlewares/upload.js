@@ -1,4 +1,4 @@
-// image upload settings shared by the API routes and the super-admin routes (multer)
+// image upload settings shared by the API routes and the super-admin routes (multer handles uploaded files in Express)
 const path = require("path");
 const multer = require("multer");
 

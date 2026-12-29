@@ -41,6 +41,8 @@ router.get("/cart", async function (req, res, next) {
   res.render("site/cart", { lines, total });
 });
 
+//Product added to cart
+
 router.get("/add-cart/:id", async function (req, res, next) {
   if (!OBJECT_ID.test(req.params.id) || !(await Product.exists({ _id: req.params.id }))) {
     req.flash("danger", "That product does not exist");
