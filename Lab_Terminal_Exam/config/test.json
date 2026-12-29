@@ -1,0 +1,7 @@
+{
+  "jwtPrivateKey": "test-private-key",
+  "db": "mongodb://127.0.0.1:27017/sapphire_store_test",
+  "port": "4001",
+  "sessionSecret": "test-session-secret",
+  "cron": "false"
+}

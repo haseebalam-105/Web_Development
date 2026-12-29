@@ -1,0 +1,41 @@
+<h1 class="h3 text-center mb-3"><%= pagetitle %></h1>
+
+<ul class="nav nav-pills justify-content-center mb-4 category-filter">
+  <li class="nav-item"><a class="nav-link <%= activeSlug === "" ? "active" : "" %>" href="/">All</a></li>
+  <% categories.forEach(function (category) { %>
+  <li class="nav-item">
+    <a class="nav-link <%= activeSlug === category.slug ? "active" : "" %>" href="/category/<%= category.slug %>"><%= category.name %></a>
+  </li>
+  <% }) %>
+</ul>
+
+<p class="text-muted small">Showing page <%= page %> of <%= totalPages %></p>
+
+<% if (products.length === 0) { %>
+<p class="text-center py-5">No products here yet.</p>
+<% } %>
+
+<div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+  <% products.forEach(function (product) { %>
+  <div class="col">
+    <div class="card h-100 product-card border-0">
+      <% if (product.image) { %>
+      <img src="/images/uploaded/<%= product.image %>" class="card-img-top" alt="<%= product.name %>" />
+      <% } else { %>
+      <div class="card-img-top no-image">No image</div>
+      <% } %>
+      <div class="card-body px-0 pb-2">
+        <h2 class="card-title h6"><%= product.name %></h2>
+        <p class="card-text fw-semibold mb-1"><%= formatPrice(product.price) %></p>
+        <p class="small text-muted mb-1"><%= product.department %><% if (product.color) { %> &middot; <%= product.color %><% } %></p>
+        <p class="small mb-0 description-clamp"><%= product.description %></p>
+      </div>
+      <a href="/add-cart/<%= product._id %>" class="btn btn-dark w-100">Add To Cart</a>
+    </div>
+  </div>
+  <% }) %>
+</div>
+
+<div class="mt-4">
+  <%- include("../layouts/partials/pagination", { baseUrl, page, totalPages }) %>
+</div>

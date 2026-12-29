@@ -1,0 +1,53 @@
+<h1 class="h3 mb-3">Shopping Cart</h1>
+
+<% if (lines.length === 0) { %>
+<div class="text-center py-5">
+  <p class="fs-5">Your cart is empty.</p>
+  <a href="/" class="btn btn-dark">Continue Shopping</a>
+</div>
+<% } else { %>
+<div class="table-responsive">
+  <table class="table align-middle">
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th class="text-end">Price</th>
+        <th class="text-center">Quantity</th>
+        <th class="text-end">Subtotal</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% lines.forEach(function (line) { const product = line.product; %>
+      <tr>
+        <td>
+          <div class="d-flex align-items-center gap-3">
+            <% if (product.image) { %><img src="/images/uploaded/<%= product.image %>" alt="" class="cart-thumb" /><% } %>
+            <span><%= product.name %></span>
+          </div>
+        </td>
+        <td class="text-end"><%= formatPrice(product.price) %></td>
+        <td class="text-center text-nowrap">
+          <a href="/remove-cart/<%= product._id %>" class="btn btn-outline-dark btn-sm" aria-label="One less">&minus;</a>
+          <span class="mx-2"><%= line.quantity %></span>
+          <a href="/add-cart/<%= product._id %>" class="btn btn-outline-dark btn-sm" aria-label="One more">+</a>
+        </td>
+        <td class="text-end"><%= formatPrice(product.price * line.quantity) %></td>
+        <td class="text-end"><a href="/remove-cart/<%= product._id %>?all=1" class="text-danger small">Remove</a></td>
+      </tr>
+      <% }) %>
+    </tbody>
+    <tfoot>
+      <tr class="fw-bold fs-5">
+        <td colspan="3" class="text-end">Total:</td>
+        <td class="text-end" id="cart-total"><%= formatPrice(total) %></td>
+        <td></td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+<div class="d-flex justify-content-between">
+  <a href="/" class="btn btn-outline-dark">Continue Shopping</a>
+  <a href="/clear-cart" class="btn btn-link text-danger">Clear cart</a>
+</div>
+<% } %>
